@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarea Final - JavaScript Avanzado</title>
+  <script type="module" src="main.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 24px;
+      color: #111827;
+      background: #f9fafb;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .subtitulo {
+      color: #6b7280;
+      margin-bottom: 40px;
+      font-size: 0.9rem;
+    }
+
+    section {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #374151;
+      margin: 0 0 6px;
+    }
+
+    .desc-seccion {
+      font-size: 0.8rem;
+      color: #9ca3af;
+      margin: 0 0 16px;
+    }
+
+    .contenedor-demo {
+      padding: 16px;
+      background: #f9fafb;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+    }
+
+    #event-log {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    #event-log h2 { margin: 0 0 12px; }
+
+    #log-lista {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.8rem;
+      font-family: monospace;
+      color: #374151;
+    }
+
+    #log-lista li {
+      padding: 4px 0;
+      border-bottom: 1px solid #f3f4f6;
+    }
+
+    #log-lista:empty::before {
+      content: 'Sin eventos aun. Interactua con los componentes.';
+      color: #9ca3af;
+    }
+
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Tarea Final - Web Components</h1>
+  <p class="subtitulo">JavaScript Avanzado - Migracion de componentes Angular a Web Components nativos</p>
+
+  <section>
+    <h2>CheckBox Grid</h2>
+
+    <div class="contenedor-demo">
+      <fudie-checkbox-grid titulo="Numero de personas" rango="6"></fudie-checkbox-grid>
+    </div>
+  </section>
+
+  <section>
+    <h2>Toolbar</h2>
+
+    <div class="contenedor-demo">
+      <fudie-toolbar id="barra-herramientas"></fudie-toolbar>
+    </div>
+  </section>
+
+  <section>
+    <h2>Button</h2>
+    <div class="contenedor-demo">
+      <fudie-button tipo="primario">Guardar</fudie-button>
+      <fudie-button tipo="secundario">Cancelar</fudie-button>
+      <fudie-button tipo="peligro">Eliminar</fudie-button>
+    </div>
+  </section>
+
+  <div id="event-log">
+    <h2>Log de eventos</h2>
+    <ul id="log-lista"></ul>
+  </div>
+
+</body>
+</html>
